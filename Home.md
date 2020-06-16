@@ -1,0 +1,1 @@
+![](https://github.com/binay-shah/module5-solution/blob/master/images/restaurant-logo_medium.png?raw=true)
